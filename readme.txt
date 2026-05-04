@@ -1,5 +1,136 @@
 == Changelog ==
 
+= 1.52.0 =
+* Improvement: Updated domain request function and reworked the new domain API.
+* Fix: Removed unnecessary console logs.
+
+= 1.51.0 =
+* New: Added lifecycle property to the user model.
+
+= 1.50.0 =
+* Improvement: Enhanced subscription updates with transaction field support.
+
+= 1.49.0 =
+* Improvement: Updated domain lookup API for improved accuracy and reliability.
+
+= 1.48.0 =
+* New: Introduced transaction confirmation update request during subscription processes.
+
+= 1.47.0 =
+* New: Added coupon banner to the dashboard.
+* Improvement: Updated contacts page and removed unnecessary contact data.
+
+= 1.46.0 =
+* Improvement: Optimized radar images for faster loading.
+* Improvement: Reduced reCAPTCHA script size.
+* Fix: Resolved visual issues caused by unnecessary script tags.
+
+= 1.45.0 =
+* Improvement: Updated plan handling to support Professional Plus.
+* Improvement: Increased plan field length to support additional plan names.
+
+= 1.44.0 =
+* Improvement: Enhanced uptime monitoring by allowing fetch errors to be counted as failures.
+
+= 1.43.0 =
+* New: Added summary endpoint for WordPress.
+
+= 1.42.0 =
+* New: Introduced notifications for disabled monitoring of abandoned targets.
+* Improvement: Added email template for paused monitoring notifications.
+
+= 1.41.0 =
+* New: Implemented file and folder exclusions during checksum and malware checks.
+* New: Added protection for the newsletter form.
+* Improvement: Enhanced activity log names for better clarity.
+* Improvement: Updated interface branding.
+
+= 1.40.0 =
+* New: Introduced Cyber Monday banner.
+* New: Launched Roadmap v1.
+
+= 1.39.0 =
+* Fix: Resolved coupon code application issues and checkout time window restrictions.
+
+= 1.38.0 =
+* Improvement: Updated PDF report with Sitemap and Integrations sections.
+* Fix: Resolved Chart.js Doughnut type display issues.
+
+= 1.37.0 =
+* New: Added Agency Plus Observability landing page.
+* Improvement: Included Correlation Overview in PDF reports.
+
+= 1.36.0 =
+* New: Launched Professional Plus landing page.
+
+= 1.35.0 =
+* New: Released Observability Overview landing page.
+
+= 1.34.0 =
+* Improvement: Started work on the Observability section.
+
+= 1.33.0 =
+* New: Integrated Professional Plus plan into billing.
+* Improvement: Updated About page, widgets, and dashboard elements.
+
+= 1.32.0 =
+* New: Launched Professional Plus plan.
+* Improvement: Updated homepage and related sections with new correlation features and wording.
+
+= 1.31.0 =
+* New: Added AI-generated summaries to weekly account and per-host reports.
+* New: Added daily and monthly reporting options.
+* Improvement: Updated Google Search Console Insights block.
+* Fix: Resolved issues with Google Search Console Top Moves retrieval.
+
+= 1.30.0 =
+* Improvement: Added daily and monthly report flags to notification settings.
+* Improvement: Updated plugin connectivity debug features and correlation notification settings.
+
+= 1.29.0 =
+* New: Added correlation endpoints.
+* New: Introduced correlation models and database methods.
+* Improvement: Updated frontend with correlation overview blocks and Care upsell block.
+
+= 1.28.0 =
+* New: Integrated Google Search Console data into the correlation mechanism.
+
+= 1.27.0 =
+* Improvement: Updated SSL adapter and added daily, weekly, and monthly host and account correlation functions.
+
+= 1.26.0 =
+* Improvement: Enhanced correlation migrations and daily event source adapters.
+
+= 1.25.0 =
+* New: Introduced Activity Log controller.
+* Improvement: Added Activity Log table to the dashboard.
+
+= 1.24.0 =
+* New: Released Core Web Vitals and Lighthouse Insights endpoints.
+* Improvement: Added user-friendly interface for Core Web Vitals and Lighthouse insights.
+
+= 1.23.0 =
+* New: Introduced Google Search Console endpoints for the frontend.
+* New: Added AI analyzer and self-adjusting thresholds to the sitemap job.
+
+= 1.22.0 =
+* New: Added sitemap retrieval support with visual diffs for easier comparison.
+* Improvement: Updated visual diffs controller for enhanced performance.
+
+= 1.21.0 =
+* New: Launched new sitemap scanning and management features for better site organization.
+
+= 1.20.0 =
+* New: Integrated Google Search Console job for improved SEO insights.
+
+= 1.19.0 =
+* New: Implemented activity job and migration for better tracking of user actions.
+* New: Added Core Web Vitals job to monitor website performance.
+
+= 1.18.0 =
+* New: Introduced unique key for health targets to enhance data integrity.
+* New: Added uptime flapping protection to ensure consistent service availability.
+
 = 1.17.0 =
 * New: Added InfluxDB integration for advanced metrics.
 * New: Launched WordPress Detector tool on homepage.
